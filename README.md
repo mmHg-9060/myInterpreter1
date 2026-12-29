@@ -3,7 +3,7 @@ My first language interpreter (Python)
 
 ## Syntax:
 - `mov <dest> <src>`: Declares dest and initializes it with src.
-- Example
+- Example  
   good:
   ```sasm
   mov a 5
@@ -22,8 +22,9 @@ My first language interpreter (Python)
   mov 1a 10
   ; Error: invalid variable name.
   ```
+---
 - Single-line comment
-- Example
+- Example  
   good:
   ```sasm
   ; This is a single-line comment
